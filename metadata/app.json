@@ -1,0 +1,36 @@
+{
+  "app_id": "app-20260414-001",
+  "build_id": "build-20260414-001",
+  "idea_id": "idea-20260329-001",
+  "app_name": "subscription-exit",
+  "display_name": "SubscriptionExit",
+  "version": "1.0.0",
+  "tagline": "Find forgotten subscriptions. Cancel what you don't use. Track your savings.",
+  "category": "Personal Finance",
+  "channel": "Personal Finance",
+  "stack": {
+    "frontend": "Next.js 16",
+    "styling": "Tailwind CSS 4",
+    "language": "TypeScript",
+    "deployment": "Vercel",
+    "auth": "none",
+    "backend": "none",
+    "payments": "deferred",
+    "persistence": "localStorage"
+  },
+  "pricing": {
+    "model": "paid_upfront",
+    "price_tier": "$4.99",
+    "in_app_purchases": false
+  },
+  "target_user": "Anyone paying for 3+ recurring subscriptions who suspects they're wasting money on services they rarely use",
+  "core_interaction": "Add subscriptions, see waste scores, cancel high-waste items, track cumulative savings",
+  "differentiators": [
+    "Waste score algorithm (cost vs. usage frequency)",
+    "Privacy-first: all data on-device, no account required",
+    "Quick-add for 15 common subscriptions",
+    "Savings tracker that grows as you cancel"
+  ],
+  "created_at": "2026-04-14T00:00:00Z",
+  "status": "Ready for Submission"
+}

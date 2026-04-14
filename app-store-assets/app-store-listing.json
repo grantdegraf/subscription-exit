@@ -1,0 +1,32 @@
+{
+  "app_name": "SubscriptionExit",
+  "subtitle": "Find & Cancel Unused Subscriptions",
+  "promotional_text": "Stop paying for what you don't use. Audit your subscriptions in under 5 minutes.",
+  "description": "The average person wastes $240 per year on subscriptions they rarely use. SubscriptionExit helps you find them, score them, and cut them.\n\nHOW IT WORKS\n\nAdd your subscriptions — quick-add from 15 common services or enter custom ones with cost, billing cycle, and category.\n\nSee your waste score — each subscription gets a score from 0-100 based on what it costs versus how much you actually use it. High-waste subscriptions surface first.\n\nCancel what you don't use — mark subscriptions as cancelled and watch your savings grow automatically.\n\nTrack your savings — see monthly and yearly savings accumulate as you cut unnecessary charges.\n\nFEATURES\n\n- Waste Score algorithm ranks every subscription by cost vs. usage\n- Quick-add panel with 15 pre-loaded common subscriptions\n- Monthly spend dashboard with yearly projection\n- Budget tracker with configurable monthly limit\n- Renewal alerts so you know before you're charged\n- Data export and import for backups\n- Multi-currency support (USD, EUR, GBP, ZAR, CAD, AUD)\n- Sort by waste score, cost, renewal date, or name\n- Filter by active, cancelled, or all subscriptions\n\nPRIVACY FIRST\n\nAll your data stays on your device. No account required. No data collection. No ads. No tracking. Period.",
+  "keywords": "subscription,cancel,subscriptions,save,money,budget,tracker,audit,recurring,payments,waste,spending,finance,bills,manage",
+  "primary_category": "Finance",
+  "secondary_category": "Utilities",
+  "content_rating": "4+",
+  "price_tier": "$4.99",
+  "privacy_policy_url": "https://subscription-exit.vercel.app/privacy",
+  "support_url": "https://subscription-exit.vercel.app/support",
+  "marketing_url": "https://subscription-exit.vercel.app",
+  "copyright": "2026 SubscriptionExit",
+  "age_rating": {
+    "made_for_kids": false,
+    "unrestricted_web_access": false,
+    "gambling": false,
+    "contests": false,
+    "alcohol_tobacco_drugs": "none",
+    "mature_suggestive": "none",
+    "profanity_crude_humor": "none",
+    "simulated_gambling": "none",
+    "horror_fear": "none",
+    "medical_treatment": "none",
+    "violence": "none",
+    "sexual_content": "none"
+  },
+  "app_review_notes": "SubscriptionExit is a personal finance utility that helps users audit and manage their recurring subscriptions. All data is stored locally on the device using browser localStorage / Capacitor Preferences. There is no backend, no user accounts, no network requests for user data, and no third-party integrations. The app does not actually cancel subscriptions — it is a tracking and decision-support tool. Users manually mark subscriptions as cancelled and the app tracks their savings.",
+  "version": "1.0.0",
+  "what_is_new": "Initial release. Audit your subscriptions, see waste scores, and track your savings."
+}
